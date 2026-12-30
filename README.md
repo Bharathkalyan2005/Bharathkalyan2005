@@ -74,6 +74,8 @@ B.Tech CSE (AI &amp; ML), Class of 2027 · Available for paid internships and ea
 
 ## 03 / My technical toolkit
 
+![AI and data, full-stack engineering, deployment and tooling](assets/toolkit.svg)
+
 | AI & data | Software engineering | Deployment & tooling |
 |---|---|---|
 | Python · RAG · embeddings · retrieval evaluation · scikit-learn · Pandas · NumPy · SQL | FastAPI · REST APIs · React · Next.js · JavaScript · TypeScript · PostgreSQL · pgvector | Git · GitHub · Docker · Vercel · Streamlit |
