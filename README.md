@@ -1,64 +1,99 @@
 <div align="center">
+<img src="assets/identity.svg" width="1040" alt="Chapala Bharath Kalyan. AI engineering, full-stack development and data. Build, measure, ship. Open to work.">
 
-# Chapala Bharath Kalyan
+<h3>Building practical AI systems and the software around them.</h3>
 
-### AI engineering × Full-stack development × Data analytics
+B.Tech CSE (AI &amp; ML), Class of 2027 · Available for paid internships and early-career roles
 
-**Build useful systems. Measure their quality. Ship reliable software.**
-
-Final-year B.Tech CSE (AI & ML) · Class of 2027 · Open to internships and early-career roles
-
-[**Portfolio**](https://portfolio-mauve-nu-47.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/ch-bharath-kalyan-9b29132ba)
+<strong><a href="https://portfolio-mauve-nu-47.vercel.app/">Explore my portfolio ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ch-bharath-kalyan-9b29132ba">Connect on LinkedIn ↗</a></strong>
 
 </div>
 
----
+## 01 / Engineering with evidence
 
-## Engineering in numbers
+[![Retrieval benchmark: Recall@5 49.1% to 69.1%, MRR 0.32 to 0.63, evaluated on 55 queries](assets/retrieval-evaluation.svg)](https://github.com/Bharathkalyan2005/RAG---Financial-Annual-Report-Risk-Analyst/tree/main/eval/results)
 
-| 736 | 49.1% → 69.1% | 0.32 → 0.63 | 5,000 |
+| **736** | **+20 percentage points** | **5,000** | **7,787** |
 |:---:|:---:|:---:|:---:|
-| Indexed financial-report chunks | Recall@5 | Mean reciprocal rank | Corporate IDs per batch |
-| RAG over five annual reports | 55 evaluation queries | 55 evaluation queries | Client-side validator |
+| Indexed report chunks | Recall@5 improvement | IDs validated per batch | Titles analyzed |
+| Financial RAG | 55 evaluation queries | Corporate ID Checker | Historical Netflix catalog |
 
-[See the RAG evaluation artifacts](https://github.com/Bharathkalyan2005/RAG---Financial-Annual-Report-Risk-Analyst/tree/main/eval/results) · [See the validation tests](https://github.com/Bharathkalyan2005/CIN-LLPIN-Checker/tree/main/tests)
+[Benchmark artifacts](https://github.com/Bharathkalyan2005/RAG---Financial-Annual-Report-Risk-Analyst/tree/main/eval/results) · [Validation tests](https://github.com/Bharathkalyan2005/CIN-LLPIN-Checker/tree/main/tests)
 
-## Selected projects
+## 02 / Featured projects
 
-| Project | What I built | Stack |
-|---|---|---|
-| **[Financial Annual Report Risk Analyst](https://github.com/Bharathkalyan2005/RAG---Financial-Annual-Report-Risk-Analyst)** | A citation-backed RAG pipeline for five Apple 10-K reports, with hybrid retrieval, reranking, financial calculations and evaluation. | Python, FastAPI, pgvector, Streamlit, Docker |
-| **[Businexa AI](https://github.com/Bharathkalyan2005/Businexa-Al)** | Business analytics with deterministic KPIs, dataset profiling and generated insights designed to keep raw rows out of LLM requests. | Next.js, FastAPI, PostgreSQL, Pandas |
-| **[Corporate ID Checker](https://github.com/Bharathkalyan2005/CIN-LLPIN-Checker)** · [Demo](https://cin-llpin-checker-lake.vercel.app/) | Bulk CIN/LLPIN format validation, field-specific diagnostics, duplicate detection, CSV exports, and automated tests. Format validation is not registry verification. | TypeScript, React, Vite, Vitest |
-| **[Suci Home](https://github.com/Bharathkalyan2005/SuciHome)** | Service booking workflows for home cleaning, with a customer-facing interface and operational data analysis. | React, TypeScript, SQL |
-| **[Netflix Catalog Analytics](https://github.com/Bharathkalyan2005/Netflix-Catalog-Recommendation)** | Cleaned and analyzed a historical 7,787-title catalog, produced dashboards and content-based recommendations. | Python, Pandas, Power BI, Excel |
-| **[Portfolio website](https://github.com/Bharathkalyan2005/portfolio)** · [Demo](https://portfolio-mauve-nu-47.vercel.app/) | Interactive project visualizations and a responsive portfolio with three visual themes. | React, TypeScript, Tailwind, Recharts |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Bharathkalyan2005/RAG---Financial-Annual-Report-Risk-Analyst"><img src="assets/rag.svg" alt="Financial Annual Report Risk Analyst project" width="380"></a>
+<br><strong><a href="https://github.com/Bharathkalyan2005/RAG---Financial-Annual-Report-Risk-Analyst">Financial Annual Report Risk Analyst</a></strong>
+<p>Citation-backed RAG across five Apple annual reports, with hybrid retrieval, reranking, financial calculations, and evaluation.</p><p><code>Python · FastAPI · pgvector · Streamlit</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Bharathkalyan2005/Businexa-Al"><img src="assets/businexa.svg" alt="Businexa AI project" width="380"></a>
+<br><strong><a href="https://github.com/Bharathkalyan2005/Businexa-Al">Businexa AI</a></strong>
+<p>Business analytics with deterministic KPIs, dataset profiling, and AI insights designed to keep raw rows out of LLM requests.</p><p><code>Next.js · FastAPI · PostgreSQL · Pandas</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Bharathkalyan2005/SuciHome"><img src="assets/suci.svg" alt="Suci Home project" width="380"></a>
+<br><strong><a href="https://github.com/Bharathkalyan2005/SuciHome">Suci Home</a></strong>
+<p>Service booking workflows, customer interfaces, and operational data analysis based on software development experience.</p><p><code>React · TypeScript · Express · SQL</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Bharathkalyan2005/CIN-LLPIN-Checker"><img src="assets/cin.svg" alt="Corporate ID Checker project" width="380"></a>
+<br><strong><a href="https://github.com/Bharathkalyan2005/CIN-LLPIN-Checker">Corporate ID Checker</a></strong>
+<p>Bulk CIN/LLPIN format validation, field-specific diagnostics, duplicate detection, CSV exports, and automated tests. Not registry verification.</p><p><code>TypeScript · React · Vite · Vitest</code></p><a href="https://cin-llpin-checker-lake.vercel.app/">Live demo ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Bharathkalyan2005/Netflix-Catalog-Recommendation"><img src="assets/netflix.svg" alt="Netflix Catalog Analytics project" width="380"></a>
+<br><strong><a href="https://github.com/Bharathkalyan2005/Netflix-Catalog-Recommendation">Netflix Catalog Analytics</a></strong>
+<p>Exploration of a historical 7,787-title catalog, content-based recommendations, dashboards and documented validation.</p><p><code>Python · Pandas · Power BI · Excel</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Bharathkalyan2005/touchless-virtual-keyboard-chrome"><img src="assets/touchless.svg" alt="Touchless Virtual Keyboard project" width="380"></a>
+<br><strong><a href="https://github.com/Bharathkalyan2005/touchless-virtual-keyboard-chrome">Touchless Virtual Keyboard</a></strong>
+<p>Browser-scoped gesture-controlled cursor and keyboard using MediaPipe, adapted from a credited Python open-source concept.</p><p><code>JavaScript · MediaPipe · Computer vision</code></p>
+</td>
+</tr>
+</table>
 
-## More builds & experiments
+<details>
+<summary><strong>Explore more builds and experiments</strong></summary>
 
-- [Enterprise Document RAG](https://github.com/Bharathkalyan2005/RAG) — document ingestion, employee Q&A and evidence-grounded responses with sources.
-- [AutoQI](https://github.com/Bharathkalyan2005/auto-Qi--Automated-Quality-Inspection) — computer vision inspection prototype, FastAPI, model training and an analytics dashboard.
-- [Touchless Virtual Keyboard](https://github.com/Bharathkalyan2005/touchless-virtual-keyboard-chrome) — browser-scoped gesture-controlled cursor and keyboard using MediaPipe; adapted from a Python open-source concept with attribution.
-- [Hasta Rekha](https://github.com/Bharathkalyan2005/Hasta-Rekha) — consultation booking platform using Next.js, authentication and PostgreSQL.
+- [Enterprise Document RAG](https://github.com/Bharathkalyan2005/RAG) — document ingestion, employee Q&A and evidence-grounded responses.
+- [AutoQI](https://github.com/Bharathkalyan2005/auto-Qi--Automated-Quality-Inspection) — computer vision inspection prototype, model training and analytics dashboard.
+- [Hasta Rekha](https://github.com/Bharathkalyan2005/Hasta-Rekha) — consultation booking platform with Next.js, authentication and PostgreSQL.
 - [Suci Home Employee](https://github.com/Bharathkalyan2005/SuciHome-Employee) — employee and cleaning-service operations interface.
+- [Portfolio website](https://github.com/Bharathkalyan2005/portfolio) — responsive project visualizations and three visual themes. [Live portfolio](https://portfolio-mauve-nu-47.vercel.app/).
 
-## Technical toolkit
+</details>
+
+## 03 / My technical toolkit
 
 | AI & data | Software engineering | Deployment & tooling |
 |---|---|---|
-| Python · RAG · embeddings · retrieval evaluation · scikit-learn · Pandas · NumPy · SQL | FastAPI · REST APIs · React · Next.js · JavaScript · PostgreSQL · pgvector | Git · GitHub · Docker · Vercel · Streamlit |
+| Python · RAG · embeddings · retrieval evaluation · scikit-learn · Pandas · NumPy · SQL | FastAPI · REST APIs · React · Next.js · JavaScript · TypeScript · PostgreSQL · pgvector | Git · GitHub · Docker · Vercel · Streamlit |
 
-## How I approach projects
+## 04 / How I work
 
-- Start with the real user problem and a clear implementation plan.
-- Build small, testable services and accessible interfaces.
-- Evaluate outputs using measurable criteria, not just screenshots.
-- Document assumptions, trade-offs, setup, and limits.
+- **Build:** start with the user problem, implement small testable services and accessible interfaces.
+- **Measure:** evaluate outputs with meaningful metrics and document limitations.
+- **Ship:** write setup guides, test workflows, and make the project easy to explore.
 
-## Currently exploring
+**Currently exploring:** reliable LLM applications, agent workflows, retrieval evaluation, and full-stack products that turn data into decisions.
 
-Reliable LLM applications, agent workflows, retrieval evaluation, and full-stack platforms that turn data into actionable decisions.
+---
 
-**Open to paid internships and early-career opportunities in AI/ML, Python backend, and full-stack engineering.** Available for international remote work from India and relocation across India.
+<div align="center">
 
-[View my portfolio](https://portfolio-mauve-nu-47.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/ch-bharath-kalyan-9b29132ba)
+### Let's build something useful.
+
+Open to AI/ML, Python backend, full-stack, and data engineering opportunities. Available for international remote work from India and relocation across India.
+
+<a href="https://portfolio-mauve-nu-47.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ch-bharath-kalyan-9b29132ba"><strong>LinkedIn</strong></a>
+
+</div>
